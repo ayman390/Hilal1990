@@ -1,0 +1,1 @@
+Use Xcode on macOS to build and archive for TestFlight. Remember to set bundle identifier and signing.
